@@ -1,19 +1,19 @@
 {
-  "generado": "2026-12-15 11:13:10",
+  "generado": "2026-12-16 11:21:07",
   "fuente": "ERP Integrens - VEGA OESTE (stock disponible)",
   "productos": {
     "600011": {
-      "n": 602.0,
+      "n": 598.0,
       "u": "DS",
       "d": "NESCAFE KIRMA TIRA 12(16X7G) + KIRMA (8X2G)"
     },
     "600012": {
-      "n": 653.0,
+      "n": 658.0,
       "u": "DS",
       "d": "NESCAFÉ KIRMA STRIP 8(10X14G) + KIRMA (5X2G)"
     },
     "N:nan 3 form lac liquida 6x390g  toalla": {
-      "n": 592.0,
+      "n": 590.0,
       "u": "",
       "d": "NAN 3 FORM LAC LIQUIDA 6X390G + TOALLA"
     },
@@ -23,92 +23,92 @@
       "d": "NESCAFE TRADICIÓN 54X7G (READY TO SELL)"
     },
     "12003780": {
-      "n": 1095.0,
+      "n": 1074.0,
       "u": "DS",
       "d": "NESTLE SORRENTO 30(20X32G) PE"
     },
     "12026716": {
-      "n": 53.039,
+      "n": 50.043,
       "u": "CJ",
       "d": "NESTLE CREMA DE LECHE LATA 48X160G XA"
     },
     "12100279": {
-      "n": 69.001,
+      "n": 65.01,
       "u": "CJ",
       "d": "NESTLE EL MANJAR BOLSA 24X500G XR"
     },
     "12162636": {
-      "n": 475.0,
+      "n": 469.0,
       "u": "DS",
       "d": "LENTEJAS BOLSA 24(24X16G)PE"
     },
     "12180615": {
-      "n": 212.005,
+      "n": 206.001,
       "u": "CJ",
       "d": "DORE GALLETA 27X230G PE"
     },
     "12188190": {
-      "n": 340.0,
+      "n": 318.0,
       "u": "DS",
       "d": "DORE INDIVIDUAL GALLETA 24(6X24G) PE"
     },
     "12227325": {
-      "n": 53.0,
+      "n": 44.015,
       "u": "DS",
       "d": "NESTLE PRINCESA CHOC CAJA 24(16X8G) PE"
     },
     "12276820": {
-      "n": 1894.0,
+      "n": 1836.0,
       "u": "DS",
       "d": "LENTEJAS CONFITE CHOC CAJA 24(20X30G) PE"
     },
     "12295077": {
-      "n": 14.003,
+      "n": 13.001,
       "u": "CJ",
       "d": "CHOCAPIC CEREAL 26X90G PE"
     },
     "12303346": {
-      "n": 217.01,
+      "n": 202.023,
       "u": "CJ",
       "d": "NESCAFE KIRMA DOY PACK ZIPPER 24X45G PE"
     },
     "12331290": {
-      "n": 1655.0,
+      "n": 1645.0,
       "u": "DS",
       "d": "NESQUIK OPTISTART CHOC TIRA15(12X13G) PE"
     },
     "12338581": {
-      "n": 627.0,
+      "n": 616.0,
       "u": "DS",
       "d": "SUBLIME CHOCOLATE GALLETA 12(24X28G) PE"
     },
     "12348027": {
-      "n": 396.0,
+      "n": 393.0,
       "u": "DS",
       "d": "NESTLE SUBLIME CHOCOLATE 28(30X14G) PE"
     },
     "12363871": {
-      "n": 127.041,
+      "n": 123.046,
       "u": "CJ",
       "d": "NESTLE CREMA DE LECHE 48X300G PE"
     },
     "12415983": {
-      "n": 3.002,
+      "n": 2.0,
       "u": "CJ",
       "d": "GERBER 2AET COMPOTA MANZANA 12X113G XW"
     },
     "12415992": {
-      "n": 6.0,
+      "n": 5.001,
       "u": "CJ",
       "d": "GERBER 2AET COMPOTA PERA 12X113G XW"
     },
     "12417518": {
-      "n": 3.007,
+      "n": 3.0,
       "u": "CJ",
       "d": "GERBER 2AET COMPOTA MANGO 12X113G XW"
     },
     "12436586": {
-      "n": 654.0,
+      "n": 635.0,
       "u": "DS",
       "d": "D'ONOFRIO COCOA TIRA-N 7(24X10G) PE"
     },
@@ -118,42 +118,42 @@
       "d": "GERBER 1AET PLATANO 16X100G XP"
     },
     "12454228": {
-      "n": 0.003,
+      "n": 0.005,
       "u": "CJ",
       "d": "GERBER 1AET MANZANA16X100G XP"
     },
     "12457878": {
-      "n": 278.0,
+      "n": 271.0,
       "u": "DS",
       "d": "NESTLE BESOSDEMOZA CHOC 24(9X24G) PE"
     },
     "12457890": {
-      "n": 76.005,
+      "n": 70.006,
       "u": "CJ",
       "d": "NESTLE BESOS DE MOZA CHOC 8X480G PE"
     },
     "12458548": {
-      "n": 70.012,
+      "n": 68.015,
       "u": "CJ",
       "d": "NESCAFE TRADICION 24X50G N1 PE"
     },
     "12459081": {
-      "n": 21.002,
+      "n": 20.016,
       "u": "CJ",
       "d": "NESCAFE TRADICION 24X100G N1 PE"
     },
     "12460634": {
-      "n": 1645.0,
+      "n": 1580.0,
       "u": "DS",
       "d": "MOROCHAS SNACK GALLETA 8(8X42G) PE"
     },
     "12468576": {
-      "n": 1046.0,
+      "n": 1022.0,
       "u": "DS",
       "d": "KIT KAT 4 FINGER 8(12X41.5G) N1 PE"
     },
     "12468592": {
-      "n": 32.007,
+      "n": 30.005,
       "u": "CJ",
       "d": "MAGGI MZC LISTA POLLO BRASA 15X45G PE"
     },
@@ -163,22 +163,22 @@
       "d": "FITNESS CEREAL 16X570G PE"
     },
     "12492218": {
-      "n": 235.003,
+      "n": 226.019,
       "u": "CJ",
       "d": "NESTLE EL MANJAR 48X200G PE"
     },
     "12497223": {
-      "n": 0.013,
+      "n": 0.002,
       "u": "CJ",
       "d": "CHOCAPIC CER 18X350G PE"
     },
     "12497503": {
-      "n": 6.012,
+      "n": 6.008,
       "u": "CJ",
       "d": "FITNESS CEREAL 18X285G PE"
     },
     "12497504": {
-      "n": 3.003,
+      "n": 2.017,
       "u": "CJ",
       "d": "FITNESS HONEY&ALMOND CER 18X330G N1 PE"
     },
@@ -188,27 +188,27 @@
       "d": "TRIX CEREAL 18X330G PE"
     },
     "12498825": {
-      "n": 690.0,
+      "n": 663.0,
       "u": "DS",
       "d": "COCOSETTE MAXI WAFER 6(24X50G) PE"
     },
     "12498837": {
-      "n": 144.013,
+      "n": 143.01,
       "u": "CJ",
       "d": "ECCO BEBIDA BASE CEBADA 24X170G N1 PE"
     },
     "12499462": {
-      "n": 71.0,
+      "n": 0.0,
       "u": "DS",
       "d": "MOROCHAS GALLETA TACO 18(6X75G) PE"
     },
     "12505181": {
-      "n": 297.043,
+      "n": 286.02,
       "u": "CJ",
       "d": "ANCHOR MEZCLA LACTEA EN POLVO 48X96G PE"
     },
     "12511310": {
-      "n": 544.0,
+      "n": 534.0,
       "u": "DS",
       "d": "SUBLIME DUO 21(30X28G) PE"
     },
@@ -218,17 +218,17 @@
       "d": "CHOCAPIC CEREAL 14X540G PE"
     },
     "12516115": {
-      "n": 11.011,
+      "n": 11.002,
       "u": "CJ",
       "d": "CORN FLAKES CEREAL 14X405G N3 XW"
     },
     "12516120": {
-      "n": 1818.022,
+      "n": 1779.02,
       "u": "CJ",
       "d": "NESTLE LECHE CONDENSADA TR 24X393G CFOPE"
     },
     "12517266": {
-      "n": 5.009,
+      "n": 5.005,
       "u": "CJ",
       "d": "D'ONOFRIO COCOA DOYPACK 12X150G PE"
     },
@@ -238,107 +238,107 @@
       "d": "MILO ACTIV-GO DOY PACK ZIPPER 48X190GPE"
     },
     "12517275": {
-      "n": 5.006,
+      "n": 4.006,
       "u": "CJ",
       "d": "NESQUIK OPTISTART CHOCOLATE 12X470G PE"
     },
     "12517277": {
-      "n": 48.008,
+      "n": 46.03,
       "u": "CJ",
       "d": "NESQUIK OPTISTART CHOCOLATE 48X190G PE"
     },
     "12518010": {
-      "n": 635.012,
+      "n": 618.014,
       "u": "DS",
       "d": "MAGGI MEZCLALISTA P/APANAR 6(15X80G) PE"
     },
     "12518111": {
-      "n": 65.005,
+      "n": 62.006,
       "u": "CJ",
       "d": "NESCAFE TRADICION 12X170G PE"
     },
     "12519668": {
-      "n": 83.012,
+      "n": 80.011,
       "u": "CJ",
       "d": "ECCO BEBIDA BASE CEBADA 15X250G PE"
     },
     "12521210": {
-      "n": 231.01,
+      "n": 223.009,
       "u": "DS",
       "d": "MAGGI CREMA ESPARRAGOS 12(12X66G) PE"
     },
     "12521212": {
-      "n": 354.008,
+      "n": 345.003,
       "u": "DS",
       "d": "MAGGI SOPA POLLO FIDEO FORT12(12X57G) PE"
     },
     "12521220": {
-      "n": 134.005,
+      "n": 130.011,
       "u": "DS",
       "d": "MAGGI CREMA HONGOS 12(12X65G) PE"
     },
     "12521624": {
-      "n": 1554.0,
+      "n": 1526.0,
       "u": "DS",
       "d": "NESTLE SUBLIME SONRISABLA 24(20X38G) PE"
     },
     "12522364": {
-      "n": 964.0,
+      "n": 958.0,
       "u": "DS",
       "d": "NESTLE SUBLIME BITTER 24(20X38G) PE"
     },
     "12522641": {
-      "n": 877.0,
+      "n": 860.0,
       "u": "DS",
       "d": "NAN 3 FORM LAC LIQUIDA 8(6X390G) PE"
     },
     "12522654": {
-      "n": 196.005,
+      "n": 185.006,
       "u": "CJ",
       "d": "NAN 3 FORM LAC LIQUIDA 24X390G PE"
     },
     "12523353": {
-      "n": 2221.0,
+      "n": 2189.0,
       "u": "DS",
       "d": "NESTLE SUBLIME ALMENDRAS 24(15X50G) PE"
     },
     "12523354": {
-      "n": 2287.0,
+      "n": 2259.0,
       "u": "DS",
       "d": "NESTLE SUBLIME EXTREMO 24(15X50G) PE"
     },
     "12523582": {
-      "n": 124.002,
+      "n": 121.006,
       "u": "CJ",
       "d": "ECCO BEBIDA BASE CEBADA 24X80G PE"
     },
     "12526089": {
-      "n": 10977.008,
+      "n": 10692.014,
       "u": "CJ",
       "d": "IDEAL CREMOSITA MZC LAC 24X390G PE"
     },
     "12526463": {
-      "n": 10.012,
+      "n": 10.009,
       "u": "CJ",
       "d": "IDEAL LIGHT MZC LAC 24X390G PE"
     },
     "12531432": {
-      "n": 4.012,
+      "n": 3.022,
       "u": "CJ",
       "d": "SUBLIME BREAKFAST CEREAL 24X230G XW"
     },
     "12533778": {
-      "n": 42.023,
+      "n": 41.012,
       "u": "CJ",
       "d": "NESQUIK OPTISTART CHOC TR 24X380G PE"
     },
     "12535266": {
-      "n": 3176.004,
+      "n": 3120.011,
       "u": "CJ",
       "d": "IDEAL AMANECER MZC LAC 24X390G PE"
     },
     "12554468": {
-      "n": 395.0,
+      "n": 394.0,
       "u": "DS",
       "d": "KIT KAT WHITE 4FNGR 4(24X41.5G) XI"
     },
@@ -353,12 +353,12 @@
       "d": "MAGGI CUBITO CARNE 32X300G PE"
     },
     "12562600": {
-      "n": 1.0,
+      "n": 0.0,
       "u": "CJ",
       "d": "D'ON BUON NATALE PANETÓN BOLSA 6X750G PE"
     },
     "12565904": {
-      "n": 118.0,
+      "n": 15.002,
       "u": "CJ",
       "d": "D'ONOFRIO PANETON BOLSA 6X880G PE"
     },
@@ -368,7 +368,7 @@
       "d": "NESTLE CORN FLAKES CEREAL 8X740G N1 XW"
     },
     "12572845": {
-      "n": 3528.0,
+      "n": 3486.0,
       "u": "DS",
       "d": "NESCAFE TRADICION TIRA 12(18X7G) PE"
     },
@@ -378,52 +378,52 @@
       "d": "MILO ACTIV-GO LATA 12X380G N1 PE"
     },
     "12581089": {
-      "n": 77.013,
+      "n": 76.036,
       "u": "CJ",
       "d": "NESTLE LCA TOPPING TARRO 48X397G PE"
     },
     "12582131": {
-      "n": 125.01,
+      "n": 114.006,
       "u": "CJ",
       "d": "NESTLE EL MANJAR BOLSA 12X1KG PE"
     },
     "12583022": {
-      "n": 1024.0,
+      "n": 1019.0,
       "u": "DS",
       "d": "SUBLIME GALLETA RELLENA 24(6X36G) PE"
     },
     "12583344": {
-      "n": 3.0,
+      "n": 2.014,
       "u": "CJ",
       "d": "NESTLE LENTEJAS FIESTA 15X240G PE"
     },
     "12585356": {
-      "n": 29.007,
+      "n": 28.01,
       "u": "CJ",
       "d": "NESCAFE DECAF MYW 12X170G PE"
     },
     "12585672": {
-      "n": 134.003,
+      "n": 129.011,
       "u": "CJ",
       "d": "NESCAFE DECAF ORIGINALDAWNJARMYW12X40GPE"
     },
     "12589930": {
-      "n": 2647.0,
+      "n": 2515.0,
       "u": "DS",
       "d": "MAGGI CALDO POLVO GALLINA 80(10X7G)N3 PE"
     },
     "12590272": {
-      "n": 796.003,
+      "n": 749.003,
       "u": "DS",
       "d": "MAGGI CALDO POLVO CARNE 80(10X7G)N4 PE"
     },
     "12591666": {
-      "n": 2970.0,
+      "n": 2883.0,
       "u": "DS",
       "d": "NESTLE SUBLIME CLASICO 24(24X26G) PE"
     },
     "12593004": {
-      "n": 5381.0,
+      "n": 5293.0,
       "u": "DS",
       "d": "MAGGI CUBO GALLINA 24(26X18.8G) N1 PE"
     },
@@ -438,57 +438,57 @@
       "d": "MAGGI CUBO GALLINA A/S 4(42X75.2G) PE"
     },
     "12593053": {
-      "n": 1776.007,
+      "n": 1734.007,
       "u": "DS",
       "d": "MAGGI CUBO CARNE 24(26X18.8G) N2 PE"
     },
     "12596788": {
-      "n": 706.0,
+      "n": 686.0,
       "u": "DS",
       "d": "NESCAFE MOKA 6(8X18G) XR"
     },
     "12596789": {
-      "n": 3045.0,
+      "n": 3001.0,
       "u": "DS",
       "d": "NESCAFE CAPPUCCINO 6(8X14G) XR"
     },
     "12602463": {
-      "n": 209.037,
+      "n": 207.041,
       "u": "CJ",
       "d": "NESTLE LCA TOPPING TARRO 96X100G PE"
     },
     "12606836": {
-      "n": 388.0,
+      "n": 380.0,
       "u": "DS",
       "d": "NESTLE TRIANGULO MARMOLEADO24(20X30G) PE"
     },
     "12610220": {
-      "n": 141.001,
+      "n": 137.012,
       "u": "CJ",
       "d": "ECCO DOYPACK 16X170G PE"
     },
     "12611025": {
-      "n": 11281.0,
+      "n": 11046.0,
       "u": "DS",
       "d": "NESCAFE KIRMA TIRA 12(16X7G) PE"
     },
     "12611517": {
-      "n": 1251.0,
+      "n": 1186.0,
       "u": "DS",
       "d": "NAN 2 FORM LAC LIQUIDA 8(6X390G) N1 PE"
     },
     "12611518": {
-      "n": 24.022,
+      "n": 22.02,
       "u": "CJ",
       "d": "NAN 2 FORM LAC LIQUIDA 24X390G N1 PE"
     },
     "12614379": {
-      "n": 2.001,
+      "n": 0.004,
       "u": "CJ",
       "d": "NESCAFÉ GOLD SIGNATURE JAR 12X95G AR"
     },
     "12614897": {
-      "n": 52.003,
+      "n": 49.004,
       "u": "CJ",
       "d": "NESCAFE GOLD SIGNATURE JAR 6X190G PE"
     },
@@ -498,17 +498,17 @@
       "d": "MAGGI SOPA CRIOLLA GLLN FD12(12X60G)N1 PE"
     },
     "12620849": {
-      "n": 322.0,
+      "n": 171.0,
       "u": "DS",
       "d": "MILO TIRAS 5(8X48G) PE"
     },
     "12622133": {
-      "n": 321.0,
+      "n": 265.0,
       "u": "DS",
       "d": "MILO ACTIV-GO 6(24X16G) PE"
     },
     "12623363": {
-      "n": 218.02,
+      "n": 213.018,
       "u": "CJ",
       "d": "NESCAFE TRADICION DP ZIPPER 24X45G N1 PE"
     },
@@ -518,17 +518,17 @@
       "d": "NESCAFE TRADICION DP ZIPPER 24X90G PE"
     },
     "12623390": {
-      "n": 10.015,
+      "n": 10.014,
       "u": "CJ",
       "d": "NESCAFE DECAF DOYPACK 24X90G PE"
     },
     "12623566": {
-      "n": 9.013,
+      "n": 9.01,
       "u": "CJ",
       "d": "NESCAFE TRADICION ZIPPER DP 16X140G N1PE"
     },
     "12623596": {
-      "n": 13.015,
+      "n": 13.013,
       "u": "CJ",
       "d": "NESCAFE KIRMA DOYPACK 16X140G PE"
     },
@@ -543,7 +543,7 @@
       "d": "NH INFUSION FRUTOS ROJOS 5(20X26G) XW"
     },
     "12624501": {
-      "n": 1.007,
+      "n": 1.005,
       "u": "CJ",
       "d": "NH INFUSION JAMAICA 12(12X26G) XW"
     },
@@ -553,32 +553,32 @@
       "d": "NH INFUSION FRUIT SAMPLER 12(12X29,6G)XW"
     },
     "12624642": {
-      "n": 276.004,
+      "n": 274.003,
       "u": "CJ",
       "d": "NESCAFÉ KIRMA 12X180G PE"
     },
     "12624841": {
-      "n": 5075.0,
+      "n": 4971.0,
       "u": "DS",
       "d": "NESTLE TRIANGULO CLASICO 24(20X29G) PE"
     },
     "12624851": {
-      "n": 4763.0,
+      "n": 4609.0,
       "u": "DS",
       "d": "ECCO SACHET 10(14X10G) PE"
     },
     "12625478": {
-      "n": 42.0,
+      "n": 41.009,
       "u": "CJ",
       "d": "NESCAFÉ FINA SELECCIÓN BOTTLE 12X170G PE"
     },
     "12627929": {
-      "n": 3725.0,
+      "n": 3681.0,
       "u": "DS",
       "d": "NESTLE SUBLIME SONRISA 24(20X37G) PE"
     },
     "12629783": {
-      "n": 2319.0,
+      "n": 2240.0,
       "u": "DS",
       "d": "NESTLÉ PRINCESA BARRA 24(18X28G) PE"
     },
@@ -588,12 +588,12 @@
       "d": "ECCO SACHET 2(14X10G) PE"
     },
     "13465905": {
-      "n": 8588.0,
+      "n": 8376.0,
       "u": "DS",
       "d": "NESCAFÉ KIRMA STRIP 8(10X14G) PE"
     },
     "13503347": {
-      "n": 5840.0,
+      "n": 5680.0,
       "u": "DS",
       "d": "NESCAFE TRADICION TIRA 8(10X14G) PE"
     },
@@ -603,42 +603,42 @@
       "d": "IDEAL OMEGA MZC LAC 8(6X390G) PE"
     },
     "14055703": {
-      "n": 82.0,
+      "n": 78.012,
       "u": "CJ",
       "d": "NEST BMBN MULTIPACK 15X320G PE"
     },
     "14410581": {
-      "n": 4.0,
+      "n": 1.0,
       "u": "DS",
       "d": "NEST TRGL CLASSIC TRAD 24(20X29G) PE"
     },
     "14495976": {
-      "n": 6230.0,
+      "n": 5976.0,
       "u": "DS",
       "d": "MRHS BISCUITS TRAD 22(12X30G) PE"
     },
     "14505965": {
-      "n": 1240.0,
+      "n": 1217.0,
       "u": "DS",
       "d": "NESTLE SBLM CRISPY 12(20X20G) PE"
     },
     "14505987": {
-      "n": 1924.0,
+      "n": 1906.0,
       "u": "DS",
       "d": "NESTLE SBLM CAPUCCINO 18(12X37G) PE"
     },
     "14506318": {
-      "n": 215.0,
+      "n": 214.0,
       "u": "DS",
       "d": "MAGCALGALLNPLV12 (488.8 + 490) G PRGALLNPLAS PE"
     },
     "14506919": {
-      "n": 68.001,
+      "n": 65.004,
       "u": "DS",
       "d": "IDL COMPLEJO-B MZC LAC 8(6X390G) PE"
     },
     "14511810": {
-      "n": 2956.0,
+      "n": 2811.0,
       "u": "DS",
       "d": "NESCAFE GOLD 12(10X11G)"
     },
@@ -648,7 +648,7 @@
       "d": "MAG CUBO GALLN+CALPLV CP 24(488.8+35)GPE"
     },
     "14531814": {
-      "n": 4110.002,
+      "n": 3994.005,
       "u": "CJ",
       "d": "D'ON BUON NATALE PANETÓN BOLSA 6X800G PE"
     },
